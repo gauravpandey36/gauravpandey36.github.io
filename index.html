@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gourav Pandey — Pharmaceutical Quality & Compliance Expert | AI Innovator</title>
+<meta name="description" content="15+ years bridging AI innovation and pharmaceutical regulatory compliance. GxP, GMP, GCP, AI/ML validation, FDA/EMA/MHRA/PMDA. Conference speaker, open-source contributor." />
+<style>
+  :root {
+    --bg: #0a0e1a;
+    --bg-elev: #111827;
+    --bg-card: #151b2c;
+    --border: #1f2937;
+    --text: #e5e7eb;
+    --text-dim: #9ca3af;
+    --text-muted: #6b7280;
+    --accent: #3b82f6;
+    --accent-2: #06b6d4;
+    --accent-glow: rgba(59, 130, 246, 0.15);
+    --success: #10b981;
+    --max-width: 1100px;
+    --radius: 14px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(circle at 20% 10%, rgba(59,130,246,0.08), transparent 40%),
+      radial-gradient(circle at 80% 80%, rgba(6,182,212,0.06), transparent 40%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
+
+  nav {
+    position: sticky;
+    top: 0;
+    background: rgba(10, 14, 26, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+  }
+  nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 24px;
+  }
+  nav .logo {
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+  }
+  nav a {
+    color: var(--text-dim);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  nav a:hover { color: var(--text); }
+
+  .hero {
+    padding: 100px 0 80px;
+    text-align: center;
+    position: relative;
+  }
+  .hero h1 {
+    font-size: clamp(36px, 6vw, 60px);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin-bottom: 16px;
+    background: linear-gradient(135deg, #ffffff 0%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .hero .title {
+    font-size: clamp(18px, 2.5vw, 22px);
+    color: var(--accent);
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+  .hero .tagline {
+    font-size: clamp(15px, 2vw, 18px);
+    color: var(--text-dim);
+    max-width: 700px;
+    margin: 0 auto 36px;
+  }
+  .hero .cta {
+    display: inline-flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.15s, box-shadow 0.15s;
+    border: 1px solid transparent;
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #fff;
+    box-shadow: 0 4px 20px var(--accent-glow);
+  }
+  .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 6px 24px rgba(59,130,246,0.3); }
+  .btn-ghost {
+    background: transparent;
+    color: var(--text);
+    border-color: var(--border);
+  }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  section { padding: 80px 0; position: relative; }
+  section h2 {
+    font-size: clamp(28px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+  section .section-sub {
+    color: var(--text-dim);
+    margin-bottom: 40px;
+    font-size: 16px;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .about-text p { color: var(--text-dim); margin-bottom: 16px; font-size: 16px; }
+  .about-text strong { color: var(--text); font-weight: 600; }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .stat {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    text-align: center;
+  }
+  .stat .num {
+    font-size: 28px;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .stat .lbl { color: var(--text-dim); font-size: 13px; margin-top: 4px; }
+
+  .projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+  }
+  .project {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+  }
+  .project:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 10px 40px rgba(59,130,246,0.1);
+  }
+  .project .badge {
+    display: inline-block;
+    background: var(--accent-glow);
+    color: var(--accent);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    align-self: flex-start;
+  }
+  .project h3 {
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    letter-spacing: -0.01em;
+  }
+  .project p {
+    color: var(--text-dim);
+    font-size: 14.5px;
+    flex: 1;
+    margin-bottom: 18px;
+  }
+  .project .metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .project .metric {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 6px;
+  }
+  .project a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .project a:hover { color: var(--accent-2); }
+
+  .research-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .research-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    border-left: 3px solid var(--accent);
+  }
+  .research-item h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .research-item p {
+    color: var(--text-dim);
+    font-size: 14px;
+  }
+
+  .expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+  }
+  .expertise-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 20px;
+    text-align: center;
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  .expertise-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+  }
+  .expertise-card .icon {
+    font-size: 22px;
+    margin-bottom: 8px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-weight: 800;
+  }
+  .expertise-card .name {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .community-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .community-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+  }
+  .community-item h4 { font-size: 17px; margin-bottom: 8px; }
+  .community-item p { color: var(--text-dim); font-size: 14.5px; }
+
+  .contact {
+    text-align: center;
+    background: linear-gradient(180deg, transparent, var(--bg-elev));
+    padding: 100px 0;
+    border-top: 1px solid var(--border);
+  }
+  .contact h2 { margin-bottom: 16px; }
+  .contact p { color: var(--text-dim); max-width: 600px; margin: 0 auto 32px; }
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .contact-links a {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 12px 20px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .contact-links a:hover { border-color: var(--accent); color: var(--accent); }
+
+  footer {
+    text-align: center;
+    padding: 30px 0;
+    color: var(--text-muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+  }
+
+  @media (max-width: 640px) {
+    nav ul { gap: 16px; }
+    nav a { font-size: 13px; }
+    .hero { padding: 60px 0 50px; }
+    section { padding: 60px 0; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Gourav Pandey</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="container">
+    <h1>Gourav Pandey</h1>
+    <div class="title">Pharmaceutical Quality &amp; Compliance Expert | AI Innovator</div>
+    <p class="tagline">Bridging the gap between AI innovation and pharmaceutical regulatory compliance.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#projects">Explore AI Projects</a>
+      <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <h2>About</h2>
+    <p class="section-sub">Where pharmaceutical rigor meets modern AI engineering.</p>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>
+          <strong>15+ years</strong> of experience in pharmaceutical quality across <strong>GMP manufacturing</strong>,
+          <strong>GCP clinical operations</strong>, <strong>AI/ML validation</strong>, and <strong>regulatory affairs</strong>.
+        </p>
+        <p>
+          Deep expertise across global regulatory frameworks — <strong>FDA, EMA, MHRA, and PMDA</strong> — with a particular focus
+          on bringing computationally validated AI systems into regulated pharmaceutical environments without compromising patient safety
+          or data integrity.
+        </p>
+        <p>
+          Conference speaker at <strong>PDA</strong> and <strong>ISPE</strong>, and an active open-source contributor building
+          production-grade AI tools for pharma compliance, quality risk management, and GxP operations.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">15+</div><div class="lbl">Years in Pharma Quality</div></div>
+        <div class="stat"><div class="num">6</div><div class="lbl">Open-Source AI Projects</div></div>
+        <div class="stat"><div class="num">315</div><div class="lbl">Deep Research Reports</div></div>
+        <div class="stat"><div class="num">65+</div><div class="lbl">Students Mentored</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="container">
+    <h2>AI Projects</h2>
+    <p class="section-sub">Production-grade open-source AI tools built specifically for regulated pharmaceutical environments.</p>
+    <div class="projects">
+
+      <div class="project">
+        <span class="badge">RAG • Compliance</span>
+        <h3>GxP-Struct</h3>
+        <p>Production retrieval-augmented generation system purpose-built for pharmaceutical compliance — engineered for verifiable, citation-grounded answers with regulatory audit trails.</p>
+        <div class="metrics">
+          <span class="metric">100% citation accuracy</span>
+          <span class="metric">Production RAG</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/gxp-struct" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project">
+        <span class="badge">Assessment • Training</span>
+        <h3>GxP AI Assessment Tool</h3>
+        <p>Comprehensive assessment platform covering GxP readiness across modules — from data integrity to validation lifecycle, with scenario-based evaluation.</p>
+        <div class="metrics">
+          <span class="metric">138 questions</span>
+          <span class="metric">28 scenarios</span>
+          <span class="metric">7 modules</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/gxp-ai-assessment" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project">
+        <span class="badge">Voice • Digital Twin</span>
+        <h3>Pharma Voice Assistant</h3>
+        <p>Voice-driven digital twin for pharma SOP walkthroughs, featuring a cloned voice, structured SOP knowledge, and a fully validated test suite.</p>
+        <div class="metrics">
+          <span class="metric">5 SOP demo</span>
+          <span class="metric">15/15 tests pass</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/pharma-voice-assistant" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project">
+        <span class="badge">Local • Offline</span>
+        <h3>GxP Local AI Assistant</h3>
+        <p>Fully offline pharma AI assistant using constrained generation, designed for environments where cloud LLMs are not permissible — air-gapped, deterministic, audit-friendly.</p>
+        <div class="metrics">
+          <span class="metric">Offline-first</span>
+          <span class="metric">Constrained generation</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/gxp-local-assistant" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project">
+        <span class="badge">Observability</span>
+        <h3>AI Monitoring for GxP</h3>
+        <p>Enterprise-grade observability stack tailored for regulated AI — drift detection, prompt/response logging, and compliance-ready audit trails.</p>
+        <div class="metrics">
+          <span class="metric">Enterprise</span>
+          <span class="metric">Audit trails</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/gxp-monitoring" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project">
+        <span class="badge">Fine-Tuning</span>
+        <h3>Pharma Fine-Tuning</h3>
+        <p>End-to-end LoRA/QLoRA training pipeline for structured pharma JSON extraction — reproducible, parameter-efficient, and built for domain-specific adaptation.</p>
+        <div class="metrics">
+          <span class="metric">LoRA / QLoRA</span>
+          <span class="metric">Pharma JSON</span>
+        </div>
+        <a href="https://github.com/gauravpandey36/pharma-fine-tuning" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="container">
+    <h2>Research &amp; Publications</h2>
+    <p class="section-sub">Bringing rigor and reproducibility to AI in pharmaceutical quality.</p>
+    <div class="research-grid">
+      <div class="research-item">
+        <h4>15+ Authored Articles</h4>
+        <p>Original published work on AI in pharma — covering RAG architectures, GxP validation, compliance automation, and risk-based AI deployment.</p>
+      </div>
+      <div class="research-item">
+        <h4>PDA 2026 Poster</h4>
+        <p>Poster presentation: <em>Graph-Augmented AI for Quality Risk Management (QRM)</em> — applying knowledge graphs to risk reasoning in regulated environments.</p>
+      </div>
+      <div class="research-item">
+        <h4>ISPE 2026 Speaker</h4>
+        <p>Conference presentations on practical AI deployment patterns, validation strategies, and compliant LLM integration in pharma operations.</p>
+      </div>
+      <div class="research-item">
+        <h4>315 Deep Research Reports</h4>
+        <p>Curated long-form research output spanning regulatory analysis, AI capability mapping, and emerging compliance frameworks.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="container">
+    <h2>Expertise Areas</h2>
+    <p class="section-sub">Domain coverage across the regulated pharmaceutical lifecycle.</p>
+    <div class="expertise-grid">
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">GMP</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">GCP</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">AI/ML Validation</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Regulatory Affairs</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Data Integrity</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Quality Risk Management</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">CAPA / Deviation</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Cleaning Validation</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Sterile Manufacturing</div></div>
+      <div class="expertise-card"><div class="icon">◆</div><div class="name">Mobile Cleanrooms</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="container">
+    <h2>Community Impact</h2>
+    <p class="section-sub">Giving back through education, mentorship, and open source.</p>
+    <div class="community-list">
+      <div class="community-item">
+        <h4>Free Education Staffing — Nonprofit</h4>
+        <p>Founder of a nonprofit initiative providing free education and staffing pathways for aspiring pharma professionals.</p>
+      </div>
+      <div class="community-item">
+        <h4>Student Mentoring</h4>
+        <p>65+ students trained in pharmaceutical quality, regulatory compliance, and AI applications in pharma — many now in industry roles.</p>
+      </div>
+      <div class="community-item">
+        <h4>Open-Source AI for Pharma</h4>
+        <p>Six production-grade open-source projects built specifically for regulated pharmaceutical environments — freely available to the global community.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="container">
+    <h2>Let's Connect</h2>
+    <p>Open to collaboration on AI in pharma, regulatory compliance, conference talks, mentorship, and open-source contributions.</p>
+    <div class="contact-links">
+      <a href="mailto:chotupandey616@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/gourav-pandey/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/gauravpandey36" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://gauravpandey.substack.com" target="_blank" rel="noopener">Substack</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 Gourav Pandey · Pharmaceutical Quality &amp; Compliance Expert · AI Innovator
+  </div>
+</footer>
+
+</body>
+</html>
