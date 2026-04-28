@@ -95,6 +95,20 @@
     text-align: center;
     position: relative;
   }
+  .hero-avatar {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;
+    margin: 0 auto 28px;
+    display: block;
+    border: 3px solid transparent;
+    background:
+      linear-gradient(var(--bg), var(--bg)) padding-box,
+      linear-gradient(135deg, var(--accent), var(--accent-2)) border-box;
+    box-shadow: 0 8px 32px rgba(59, 130, 246, 0.25);
+  }
   .hero h1 {
     font-size: clamp(36px, 6vw, 60px);
     font-weight: 800;
@@ -387,6 +401,7 @@
 
 <header class="hero">
   <div class="container">
+    <img class="hero-avatar" src="avatar.jpg" alt="Gourav Pandey" />
     <h1>Gourav Pandey</h1>
     <div class="title">Pharmaceutical Quality &amp; Compliance Expert | AI Innovator</div>
     <p class="tagline">Bridging the gap between AI innovation and pharmaceutical regulatory compliance.</p>
